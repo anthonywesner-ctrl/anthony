@@ -23,6 +23,42 @@ html,body{background:#f4f2ef;color:var(--ink);font-family:Inter,ui-sans-serif,sy
 .voice-setting{display:flex;align-items:center;gap:6px;color:#6c7179;font:700 9px Inter,system-ui,sans-serif;letter-spacing:.05em}.voice-setting select{max-width:185px;border:1px solid #dedad4;border-radius:8px;background:#fff;color:#30343b;padding:7px 8px;font:500 11px Inter,system-ui,sans-serif}.module-frame{padding:clamp(20px,4vw,38px)}.module-kicker{color:#a72a3d;font:800 11px Inter,system-ui,sans-serif;letter-spacing:.12em}.module-frame h2{font:800 clamp(27px,4vw,40px)/1.1 Inter,system-ui,sans-serif;letter-spacing:-.03em;margin:10px 0}.module-subtitle{font:16px/1.55 Inter,system-ui,sans-serif;color:#60656d}.agenda{margin:18px 0;padding:12px 15px;border-radius:10px;background:#f8f4ef;color:#8d3d30;font:800 11px/1.6 Inter,system-ui,sans-serif;letter-spacing:.025em}.module-frame h3{font:750 16px Inter,system-ui,sans-serif;color:#2b3037;margin:22px 0 10px}.lesson-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.lesson-card{padding:14px;border:1px solid #e5e1dc;border-radius:10px;background:#fbfaf8;color:#555b64;font:14px/1.55 Inter,system-ui,sans-serif}.lesson-card b{display:block;color:#30343b;font-size:12px;margin-bottom:5px}.roleplay-card,.teachback-card{margin-top:16px;padding:16px;border-radius:12px;background:#f7f7f4;border:1px solid #e4e1db}.roleplay-card h3,.teachback-card h3{margin:0 0 8px}.roleplay-card p,.teachback-card p{font:14px/1.65 Inter,system-ui,sans-serif;color:#535962;margin:0}.teachback-card label{display:block;margin-top:12px;font:700 12px Inter,system-ui,sans-serif}.teachback-card textarea{display:block;width:100%;margin-top:7px;resize:vertical;border:1px solid #dedbd6;border-radius:9px;padding:10px;font:14px/1.5 Inter,system-ui,sans-serif;color:#30343b;background:white}.teachback-card small,.module-footnote{display:block;margin-top:8px;color:#777c83;font:11px/1.5 Inter,system-ui,sans-serif}.module-frame>.pixel-btn{margin-top:18px}.dialogue-box{padding:10px 12px;margin:8px 0 10px;border-left:3px solid #c52f43;background:#f8f6f3;border-radius:0 8px 8px 0}.dialogue-box span{font:800 9px Inter,system-ui,sans-serif;letter-spacing:.1em;color:#9f293a}.dialogue-box p{margin:4px 0 0;font:14px/1.5 Inter,system-ui,sans-serif;color:#434851}
 @media(max-width:760px){.lesson-grid{grid-template-columns:1fr}.voice-setting select{max-width:125px}.top-actions{flex-wrap:wrap;justify-content:flex-end}}
 </style>
+<style id="large-type">
+/* Larger type throughout the training game */
+body{font-size:16px}
+.brand{font-size:16px}.brand-icon{font-size:17px}
+.pixel-btn,.tiny-btn{font-size:15px;padding:12px 16px}.tiny-btn{font-size:14px;padding:10px 13px}
+.voice-setting{font-size:12px}.voice-setting select{font-size:14px;padding:9px 10px;max-width:240px}
+.statusbar{font-size:13px;line-height:1.5}.eyebrow,.module-kicker{font-size:13px}
+.hero p{font-size:18px;line-height:1.65}.hero h1{font-size:clamp(36px,5.5vw,58px)}
+.badge{font-size:12px;padding:8px 11px}.creator{font-size:13px}.intro-note{font-size:15px;line-height:1.7}
+.round-label{font-size:14px}.score-pill{font-size:14px}.tag{font-size:12px}.mode{font-size:12px;padding:7px 10px}
+.question h2{font-size:clamp(23px,3vw,32px);line-height:1.28}
+.scene{font-size:17px;line-height:1.7}.prompt{font-size:16px;line-height:1.6}
+.answer{font-size:16px;line-height:1.6;padding:13px 15px;min-height:58px;gap:12px}
+.letter{width:29px;height:29px;font-size:15px}.answer.truefalse{grid-template-columns:29px 1fr}
+.feedback{font-size:16px;line-height:1.7;padding:15px}.feedback strong{font-size:14px}
+.callout{font-size:16px;line-height:1.75}.results h2{font-size:clamp(30px,4.5vw,44px)}
+.big-score{font-size:50px}.meter{font-size:14px}.review li{font-size:16px;line-height:1.7}
+.footer{font-size:12px;line-height:1.5}.toast{font-size:14px;padding:13px 17px}
+.module-frame h2{font-size:clamp(30px,4.2vw,46px)}.module-subtitle{font-size:18px;line-height:1.65}
+.agenda{font-size:14px;line-height:1.7;padding:14px 17px}.module-frame h3{font-size:19px}
+.lesson-card{font-size:16px;line-height:1.7;padding:16px}.lesson-card b{font-size:14px}
+.roleplay-card p,.teachback-card p{font-size:16px;line-height:1.75}
+.teachback-card label{font-size:15px}.teachback-card textarea{font-size:16px;line-height:1.6;padding:12px}
+.teachback-card small,.module-footnote{font-size:13px;line-height:1.65}
+.dialogue-box span{font-size:12px}.dialogue-box p{font-size:16px;line-height:1.7}
+@media(max-width:760px){
+ .brand{font-size:14px}.pixel-btn,.tiny-btn{font-size:14px;padding:11px 12px}
+ .statusbar{font-size:11px;gap:8px}.voice-setting{font-size:11px}.voice-setting select{font-size:13px;max-width:145px}
+ .hero p{font-size:17px}.badge{font-size:11px}.intro-note{font-size:15px}
+ .question{padding:20px}.question h2{font-size:25px}.scene{font-size:17px}.prompt{font-size:16px}
+ .answer{font-size:16px;padding:13px 12px}.art-caption{font-size:12px}
+ .module-frame{padding:22px}.module-frame h2{font-size:31px}.module-subtitle{font-size:17px}
+ .agenda{font-size:12px}.lesson-card{font-size:16px}.roleplay-card p,.teachback-card p{font-size:16px}
+ .footer{font-size:12px}
+}
+</style>
 </head>
 <body>
 <main class="wrap">
